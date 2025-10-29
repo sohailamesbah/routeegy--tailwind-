@@ -1,0 +1,21 @@
+.divider {
+  position: relative;
+  height: 3px;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  height: 3px;
+  width: 100px;
+}
+
+.divider span {
+  font-size: 30px;
+}
+

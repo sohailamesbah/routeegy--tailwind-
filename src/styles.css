@@ -1,1 +1,49 @@
 /* You can add global styles to this file, and also import other style files */
+.colorHome {
+  color: #fff;
+}
+
+
+
+.bgHome::after,
+.bgHome::before {
+  content: '';
+  background-color: #fff;
+}
+
+.bgContact {
+  color: rgba(44, 62, 80);;
+}
+
+.bgContact::after,
+.bgContact::before {
+  content: '';
+  background-color: rgba(44, 62, 80);
+}
+
+
+
+
+
+.colorAbout {
+  color: #fff;
+}
+
+
+.bgAbout::after,
+.bgAbout::before {
+  content: '';
+  background-color: white;
+}
+
+
+.bgPortfolio{
+  color: rgba(44, 62, 80);;
+}
+
+
+.bgPortfolio::after,
+.bgPortfolio::before {
+  content: '';
+  background-color: rgba(44, 62, 80);
+}
