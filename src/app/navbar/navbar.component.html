@@ -1,29 +1,43 @@
-<nav class="navbar navbar-expand-lg ">
-      <div class="container">
-        <a class="navbar-brand" href="#">Start Framework</a>
-        <button
-          class="navbar-toggler text-white border-white"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
 
-        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-          <ul class="navbar-nav ">
-            <li class="nav-item me-3">
-<a class="nav-link" routerLink="/about"  routerLinkActive="active-link"
+<nav class=" bg-[#2C3E50] h-24 dark:bg-black">
+      <div class="container flex justify-around items-center ">
+        <div class="pt-7">
+          <a class="text-white text-4xl font-bold uppercase mt-" href="#">Start Framework</a>
+        
+        </div>
+
+        <div >
+          <ul class=" flex items-center  font-bold  text-white uppercase pt-10 text-base
+ ">
+            <li class="nav-item ms-7">
+<a class=" space-x-20 " routerLink="/about"  routerLinkActive="bg-teal-500 rounded p-2"
  [routerLinkActiveOptions]="{ exact: true }">About</a>
             </li>
-            <li class="nav-item me-3">
-              <a class="nav-link" routerLink="/portfolio"   routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: true }">Portfolio</a>
+            <li class=" ms-7">
+              <a class="nav-link" routerLink="/portfolio"   routerLinkActive=" bg-teal-500 rounded p-2 " [routerLinkActiveOptions]="{ exact: true }">Portfolio</a>
             </li>
-            <li class="nav-item me-3">
-              <a class="nav-link" routerLink="/contact"  routerLinkActive="active-link"
+            <li class="ms-7 ">
+              <a class="nav-link" routerLink="/contact"  routerLinkActive="bg-teal-500 rounded p-2"
  [routerLinkActiveOptions]="{ exact: true }">Contact</a>
             </li>
           </ul>
         </div>
+
+<div>
+
+  <span class="font-bold text-center text-white p-4 dark:hidden uppercase">dark</span>
+  <span class="hidden dark:text-white dark:inline-block font-bold p-4 uppercase">light</span>
+  <input
+      id="switch-link"
+      type="checkbox"
+      class="appearance-none mt-10 relative inline-block rounded-full w-12 h-6 cursor-pointer before:inline-block before:absolute before:top-0 before:left-0 before:w-full before:h-full before:rounded-full before:bg-stone-200 before:transition-colors before:duration-200 before:ease-in after:absolute after:top-2/4 after:left-0 after:-translate-y-2/4 after:w-6 after:h-6 after:border after:border-stone-200 after:bg-white after:rounded-full checked:after:translate-x-full after:transition-all after:duration-200 after:ease-in disabled:opacity-50 disabled:cursor-not-allowed dark:after:bg-white checked:before:bg-stone-800 checked:after:border-stone-800"
+    (click)="toggleTheme()"
+
+/>
+</div>
+
       </div>
     </nav>
+
+
+    

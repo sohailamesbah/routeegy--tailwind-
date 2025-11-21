@@ -1,49 +1,25 @@
 /* You can add global styles to this file, and also import other style files */
-.colorHome {
-  color: #fff;
-}
-
-
-
-.bgHome::after,
-.bgHome::before {
-  content: '';
-  background-color: #fff;
-}
-
-.bgContact {
-  color: rgba(44, 62, 80);;
-}
-
-.bgContact::after,
-.bgContact::before {
-  content: '';
-  background-color: rgba(44, 62, 80);
-}
 
 
 
 
-
-.colorAbout {
-  color: #fff;
-}
-
-
-.bgAbout::after,
-.bgAbout::before {
-  content: '';
-  background-color: white;
-}
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "flowbite/src/themes/default"; 
 
 
-.bgPortfolio{
-  color: rgba(44, 62, 80);;
-}
 
+@layer components {
 
-.bgPortfolio::after,
-.bgPortfolio::before {
-  content: '';
-  background-color: rgba(44, 62, 80);
-}
+  .bgHome {
+    @apply text-white;
+  }
+
+  .bgContact{
+    @apply text-gray-900
+  }
+  
+  }
+
+  

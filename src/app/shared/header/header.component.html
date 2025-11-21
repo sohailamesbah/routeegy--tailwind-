@@ -2,9 +2,19 @@
   <ng-content select="h1">
 
   </ng-content>
-  <div class="divider" [class]="headerColor">
-    <span>★</span>
-  </div>
+  <div class="divider relative flex items-center justify-center">
+  <span class=" dark:text-white relative text-xl text-current
+    before:content-[''] before:absolute before:left-[-110px] before:top-1/2 before:-translate-y-1/2 before:w-[100px] before:h-[3px] before:bg-current
+    after:content-['']  after:absolute  after:right-[-110px] after:top-1/2  after:-translate-y-1/2  after:w-[100px]  after:h-[3px] after:bg-current
+  ">
+    ★
+  </span>
+</div>
+
+
+
+
+               
   <ng-content></ng-content>
 </section>
 
